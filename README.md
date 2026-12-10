@@ -2,6 +2,8 @@
 
 A 2013 arcade game rebuilt with modern web standards: your silhouette, captured by the webcam, becomes a pixel grid you use to destroy the blue alien. There is no controller, keyboard, or installation: **your body is the controller**.
 
+![Palm Blasters gameplay preview](palm_blasters.gif)
+
 ## Quick start
 
 Requirements: **Node.js 22.12 or newer** (the server uses Node's built-in SQLite) and a browser with `getUserMedia` support.
