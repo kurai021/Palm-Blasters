@@ -139,3 +139,8 @@ public/assets/             Audio, fonts, and local MediaPipe model
 ```
 
 The legacy version (Node KO 2013, Express 3, Jade, Stylus, CoffeeScript and jQuery) is preserved in Git history at commit `8a7633c`.
+
+## License
+
+The source code is licensed under the [MIT License](LICENSE). Third-party
+assets and their terms are documented in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

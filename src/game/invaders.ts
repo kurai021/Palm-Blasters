@@ -1,6 +1,6 @@
 // Sprites of 13 × 9 pixels preserved from the original project.
-// Copyright (C) 2012 Richard Alexander Armuelles Zeballos.
-// Original license: GNU Affero General Public License v3 or later.
+// Copyright (c) 2013-2026 Richard Armuelles.
+// Licensed under the MIT License. See LICENSE.
 export const INVADERS: readonly (readonly number[])[] = [
   [0x00, 0x0e, 0x18, 0xbe, 0x6d, 0x3d, 0x3c, 0x3d, 0x6d, 0xbe, 0x18, 0x0e, 0x00],
   [0x00, 0x00, 0x19, 0x3a, 0x6d, 0xfa, 0xfa, 0x6d, 0x3a, 0x19, 0x00, 0x00, 0x00],
